@@ -1,0 +1,1 @@
+Learning MCP. Created a MCP Server which consists of 2 tools: 1) Rolling dice, 2) Adding 2 numbers. 
